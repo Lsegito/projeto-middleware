@@ -1,0 +1,8 @@
+<resposta>
+  <cliente>
+    <id>REPLACE_WITH_ID</id>
+    <nome>Fulano</nome>
+    <email>fulano@example.com</email>
+    <cpf encrypt="aes">IV_BASE64:ENCRYPTED_BASE64</cpf>
+  </cliente>
+</resposta>

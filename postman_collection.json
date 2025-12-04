@@ -1,0 +1,61 @@
+{
+  "info": {
+    "name": "XML Middleware Demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Cadastrar Cliente",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "ApiToken test-api-token"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Fulano de Tal\",\n  \"email\": \"fulano@example.com\",\n  \"cpf\": \"12345678900\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/clientes",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "clientes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Consultar Cliente (trocar id)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "ApiToken test-api-token"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/clientes/{{id}}",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "clientes",
+            "{{id}}"
+          ]
+        }
+      }
+    }
+  ]
+}
